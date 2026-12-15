@@ -33,7 +33,7 @@ jobs:
         run: flutter pub get
 
       - name: Build Flutter Web
-        run: flutter build web --release --base-href /my_flutter_web/
+        run: flutter build web --release --base-href /dune_billing/
 
       - name: Add nojekyll
         run: touch build/web/.nojekyll
