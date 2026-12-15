@@ -1,5 +1,9 @@
 # Dune Billing (Flutter + Firebase)
 
+## Flutter Web Deployment
+
+Hosted using GitHub Pages.
+
 ## Setup
 1. `flutter create .`        (adds android/ios/web/windows folders)
 2. `flutter pub get`
